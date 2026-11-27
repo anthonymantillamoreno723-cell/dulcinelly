@@ -75,3 +75,12 @@ h1 { font-size: 1.5rem; margin-bottom: 1.5rem; }
     padding: 0.5rem 0;
 }
 #carrito button { margin-top: 0; }
+
+@media (max-width: 600px) {
+    main { padding: 1rem; }
+    h1 { font-size: 1.2rem; }
+    #sala { gap: 6px; }
+    .asiento { font-size: 0.75rem; padding: 0.5rem 0; }
+    .resumen { flex-wrap: wrap; gap: 1rem; }
+    #productos { flex-direction: column; }
+}
