@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elige tus asientos · Cineplanet</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/sala.js" defer></script>
+</head>
+<body>
+    <header class="cabecera">
+    <p>Cineplanet Real Plaza Trujillo</p>
+    </header>
+    <main>
+    <h1>Avengers: Doomsday · 6:30 pm · Sala 5</h1>
+    <div class="pantalla">PANTALLA</div>
+    <div id="sala"></div>
+    <section class="resumen">
+        <p>Asientos: <span id="contador">0</span></p>
+        <p>Total: S/ <span id="total">0</span></p>
+        <button id="btnConfirmar" disabled>Confirmar</button>
+    </section>
+    <ul id="compras"></ul>
+    <section class="confiteria">
+        <h2>Confitería</h2>
+        <div id="productos"></div>
+        <ul id="carrito"></ul>
+        <p>Total confitería: S/ <span id="totalCarrito">0</span></p>
+    <button id="btnVaciar">Vaciar carrito</button>
+    </section>
+</main>
+</body>
+</html>
