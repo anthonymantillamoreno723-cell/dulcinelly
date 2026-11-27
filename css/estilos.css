@@ -29,7 +29,7 @@ h1 { font-size: 1.5rem; margin-bottom: 1.5rem; }
     cursor: pointer;
 }
 .elegido { background: #3ecf8e; color: #0b0d12; }
-.ocupado { background: #444a57; color: #6b7280;cursor: not-allowed; }
+.ocupado { background: #444a57; color: #c5cad6;cursor: not-allowed; }
 
 
 .resumen {
